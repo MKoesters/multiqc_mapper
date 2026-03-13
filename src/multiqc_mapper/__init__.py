@@ -20,4 +20,8 @@ from .mapper import ConceptRegistry, resolve
 from .discover import discover_concepts
 
 __all__ = ["ConceptRegistry", "resolve", "discover_concepts"]
-__version__ = "0.1.1"
+try:
+    from importlib.metadata import version
+    __version__ = version("multiqc-mapper")
+except Exception:
+    __version__ = "unknown"

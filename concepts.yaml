@@ -1,0 +1,487 @@
+version: '1.0'
+generated_by: multiqc-mapper discover
+multiqc_version: '1.33'
+note: |-
+  AUTO-GENERATED — edit this file to merge equivalent metrics across tools.
+  Each concept key (e.g. 'samtools.total_reads') maps to the (anchor, metric) pair
+  in the MultiQC parquet.  To unify cross-tool equivalents, add multiple entries
+  under 'sources:' and pick a meaningful concept key.
+
+  Concepts sharing the same 'shared_key' are likely measuring the same quantity
+  in different tools — they are good candidates for merging.
+
+  shared_key groups discovered in this run:
+    base_count: samtools.bases_mapped_cigar, samtools.bases_trimmed, samtools.bases_duplicated
+    read_count: samtools.raw_total_sequences, samtools.reads_mapped_and_paired, samtools.reads_properly_paired, samtools.reads_duplicated, samtools.reads_qc_failed, samtools.reads_mq0, samtools.pairs_on_different_chromosomes, samtools.pairs_with_other_orientation, samtools.inward_oriented_pairs, samtools.outward_oriented_pairs, rseqc.total_records, rseqc.qc_failed, rseqc.optical_pcr_duplicate, rseqc.non_primary_hits, rseqc.unmapped_reads, rseqc.mapq_gte_mapq_cut_unique, rseqc.read_1, rseqc.read_2, rseqc.reads_map_to_sense, rseqc.reads_map_to_antisense, rseqc.non_splice_reads, rseqc.splice_reads, rseqc.reads_mapped_in_proper_pairs, rseqc.proper_paired_reads_map_to_different_chrom
+concepts:
+  samtools.raw_total_sequences:
+    sources:
+    - anchor: samtools-stats-dp
+      metric: raw_total_sequences
+      section_key: samtools-stats-dp_table
+      tool: samtools
+      title: Total sequences
+      shared_key: read_count
+    title: Total sequences
+    description: Total sequences
+    unit: reads M
+    shared_key: read_count
+  samtools.reads_mapped_and_paired:
+    sources:
+    - anchor: samtools-stats-dp
+      metric: reads_mapped_and_paired
+      section_key: samtools-stats-dp_table
+      tool: samtools
+      title: Mapped & paired
+      description: Paired-end technology bit set + both mates mapped
+      shared_key: read_count
+    title: Mapped & paired
+    description: Paired-end technology bit set + both mates mapped
+    unit: reads M
+    shared_key: read_count
+  samtools.reads_properly_paired:
+    sources:
+    - anchor: samtools-stats-dp
+      metric: reads_properly_paired
+      section_key: samtools-stats-dp_table
+      tool: samtools
+      title: Properly paired
+      description: Proper-pair bit set
+      shared_key: read_count
+    title: Properly paired
+    description: Proper-pair bit set
+    unit: reads M
+    shared_key: read_count
+  samtools.reads_duplicated:
+    sources:
+    - anchor: samtools-stats-dp
+      metric: reads_duplicated
+      section_key: samtools-stats-dp_table
+      tool: samtools
+      title: Duplicated
+      description: PCR or optical duplicate bit set
+      shared_key: read_count
+    title: Duplicated
+    description: PCR or optical duplicate bit set
+    unit: reads M
+    shared_key: read_count
+  samtools.reads_qc_failed:
+    sources:
+    - anchor: samtools-stats-dp
+      metric: reads_QC_failed
+      section_key: samtools-stats-dp_table
+      tool: samtools
+      title: QC Failed
+      shared_key: read_count
+    title: QC Failed
+    description: QC Failed
+    unit: reads M
+    shared_key: read_count
+  samtools.reads_mq0:
+    sources:
+    - anchor: samtools-stats-dp
+      metric: reads_MQ0
+      section_key: samtools-stats-dp_table
+      tool: samtools
+      title: Reads MQ0
+      description: Reads mapped and MQ=0
+      shared_key: read_count
+    title: Reads MQ0
+    description: Reads mapped and MQ=0
+    unit: reads M
+    shared_key: read_count
+  samtools.bases_mapped_cigar:
+    sources:
+    - anchor: samtools-stats-dp
+      metric: bases_mapped_(cigar)
+      section_key: samtools-stats-dp_table
+      tool: samtools
+      title: Mapped bases (CIGAR)
+      shared_key: base_count
+    title: Mapped bases (CIGAR)
+    description: Mapped bases (CIGAR)
+    unit: bases Mb
+    shared_key: base_count
+  samtools.bases_trimmed:
+    sources:
+    - anchor: samtools-stats-dp
+      metric: bases_trimmed
+      section_key: samtools-stats-dp_table
+      tool: samtools
+      title: Bases Trimmed
+      shared_key: base_count
+    title: Bases Trimmed
+    description: Bases Trimmed
+    unit: bases Mb
+    shared_key: base_count
+  samtools.bases_duplicated:
+    sources:
+    - anchor: samtools-stats-dp
+      metric: bases_duplicated
+      section_key: samtools-stats-dp_table
+      tool: samtools
+      title: Duplicated bases
+      shared_key: base_count
+    title: Duplicated bases
+    description: Duplicated bases
+    unit: bases Mb
+    shared_key: base_count
+  samtools.pairs_on_different_chromosomes:
+    sources:
+    - anchor: samtools-stats-dp
+      metric: pairs_on_different_chromosomes
+      section_key: samtools-stats-dp_table
+      tool: samtools
+      title: Diff chromosomes
+      description: Pairs on different chromosomes
+      shared_key: read_count
+    title: Diff chromosomes
+    description: Pairs on different chromosomes
+    unit: reads M
+    shared_key: read_count
+  samtools.pairs_with_other_orientation:
+    sources:
+    - anchor: samtools-stats-dp
+      metric: pairs_with_other_orientation
+      section_key: samtools-stats-dp_table
+      tool: samtools
+      title: Other orientation
+      description: Pairs with other orientation
+      shared_key: read_count
+    title: Other orientation
+    description: Pairs with other orientation
+    unit: reads M
+    shared_key: read_count
+  samtools.inward_oriented_pairs:
+    sources:
+    - anchor: samtools-stats-dp
+      metric: inward_oriented_pairs
+      section_key: samtools-stats-dp_table
+      tool: samtools
+      title: Inward pairs
+      description: Inward oriented pairs
+      shared_key: read_count
+    title: Inward pairs
+    description: Inward oriented pairs
+    unit: reads M
+    shared_key: read_count
+  samtools.outward_oriented_pairs:
+    sources:
+    - anchor: samtools-stats-dp
+      metric: outward_oriented_pairs
+      section_key: samtools-stats-dp_table
+      tool: samtools
+      title: Outward pairs
+      description: Outward oriented pairs
+      shared_key: read_count
+    title: Outward pairs
+    description: Outward oriented pairs
+    unit: reads M
+    shared_key: read_count
+  rseqc.total_records:
+    sources:
+    - anchor: rseqc_bam_stat
+      metric: total_records
+      section_key: rseqc_bam_stat_table
+      tool: rseqc
+      title: Total records
+      shared_key: read_count
+    title: Total records
+    description: Total records
+    unit: reads M
+    shared_key: read_count
+  rseqc.qc_failed:
+    sources:
+    - anchor: rseqc_bam_stat
+      metric: qc_failed
+      section_key: rseqc_bam_stat_table
+      tool: rseqc
+      title: QC failed
+      shared_key: read_count
+    title: QC failed
+    description: QC failed
+    unit: reads M
+    shared_key: read_count
+  rseqc.optical_pcr_duplicate:
+    sources:
+    - anchor: rseqc_bam_stat
+      metric: optical_pcr_duplicate
+      section_key: rseqc_bam_stat_table
+      tool: rseqc
+      title: Duplicates
+      description: Optical/PCR duplicate
+      shared_key: read_count
+    title: Duplicates
+    description: Optical/PCR duplicate
+    unit: reads M
+    shared_key: read_count
+  rseqc.non_primary_hits:
+    sources:
+    - anchor: rseqc_bam_stat
+      metric: non_primary_hits
+      section_key: rseqc_bam_stat_table
+      tool: rseqc
+      title: Non primary hit
+      shared_key: read_count
+    title: Non primary hit
+    description: Non primary hit
+    unit: reads M
+    shared_key: read_count
+  rseqc.unmapped_reads:
+    sources:
+    - anchor: rseqc_bam_stat
+      metric: unmapped_reads
+      section_key: rseqc_bam_stat_table
+      tool: rseqc
+      title: Unmapped
+      description: Unmapped reads
+      shared_key: read_count
+    title: Unmapped
+    description: Unmapped reads
+    unit: reads M
+    shared_key: read_count
+  rseqc.mapq_gte_mapq_cut_unique:
+    sources:
+    - anchor: rseqc_bam_stat
+      metric: mapq_gte_mapq_cut_unique
+      section_key: rseqc_bam_stat_table
+      tool: rseqc
+      title: Unique
+      description: mapq >= mapq_cut (unique)
+      shared_key: read_count
+    title: Unique
+    description: mapq >= mapq_cut (unique)
+    unit: reads M
+    shared_key: read_count
+  rseqc.read_1:
+    sources:
+    - anchor: rseqc_bam_stat
+      metric: read_1
+      section_key: rseqc_bam_stat_table
+      tool: rseqc
+      title: Read-1
+      shared_key: read_count
+    title: Read-1
+    description: Read-1
+    unit: reads M
+    shared_key: read_count
+  rseqc.read_2:
+    sources:
+    - anchor: rseqc_bam_stat
+      metric: read_2
+      section_key: rseqc_bam_stat_table
+      tool: rseqc
+      title: Read-2
+      shared_key: read_count
+    title: Read-2
+    description: Read-2
+    unit: reads M
+    shared_key: read_count
+  rseqc.reads_map_to_sense:
+    sources:
+    - anchor: rseqc_bam_stat
+      metric: reads_map_to_sense
+      section_key: rseqc_bam_stat_table
+      tool: rseqc
+      title: +ve strand
+      description: Reads map to '+'
+      shared_key: read_count
+    title: +ve strand
+    description: Reads map to '+'
+    unit: reads M
+    shared_key: read_count
+  rseqc.reads_map_to_antisense:
+    sources:
+    - anchor: rseqc_bam_stat
+      metric: reads_map_to_antisense
+      section_key: rseqc_bam_stat_table
+      tool: rseqc
+      title: -ve strand
+      description: Reads map to '-'
+      shared_key: read_count
+    title: -ve strand
+    description: Reads map to '-'
+    unit: reads M
+    shared_key: read_count
+  rseqc.non_splice_reads:
+    sources:
+    - anchor: rseqc_bam_stat
+      metric: non-splice_reads
+      section_key: rseqc_bam_stat_table
+      tool: rseqc
+      title: Non-splice reads
+      shared_key: read_count
+    title: Non-splice reads
+    description: Non-splice reads
+    unit: reads M
+    shared_key: read_count
+  rseqc.splice_reads:
+    sources:
+    - anchor: rseqc_bam_stat
+      metric: splice_reads
+      section_key: rseqc_bam_stat_table
+      tool: rseqc
+      title: Splice reads
+      shared_key: read_count
+    title: Splice reads
+    description: Splice reads
+    unit: reads M
+    shared_key: read_count
+  rseqc.reads_mapped_in_proper_pairs:
+    sources:
+    - anchor: rseqc_bam_stat
+      metric: reads_mapped_in_proper_pairs
+      section_key: rseqc_bam_stat_table
+      tool: rseqc
+      title: Proper pairs
+      description: Reads mapped in proper pairs
+      shared_key: read_count
+    title: Proper pairs
+    description: Reads mapped in proper pairs
+    unit: reads M
+    shared_key: read_count
+  rseqc.proper_paired_reads_map_to_different_chrom:
+    sources:
+    - anchor: rseqc_bam_stat
+      metric: proper-paired_reads_map_to_different_chrom
+      section_key: rseqc_bam_stat_table
+      tool: rseqc
+      title: Different chrom
+      description: Proper-paired reads map to different chrom
+      shared_key: read_count
+    title: Different chrom
+    description: Proper-paired reads map to different chrom
+    unit: reads M
+    shared_key: read_count
+  samtools_stats.error_rate:
+    sources:
+    - anchor: general_stats_table
+      metric: error_rate
+      section_key: samtools
+      tool: samtools_stats
+      namespace: 'samtools stats: stats'
+      title: Error rate
+      description: Error rate from samtools stats
+    title: Error rate
+    description: Error rate from samtools stats
+    unit: '%'
+  samtools_stats.reads_mapped_percent:
+    sources:
+    - anchor: general_stats_table
+      metric: reads_mapped_percent
+      section_key: samtools
+      tool: samtools_stats
+      namespace: 'samtools stats: stats'
+      title: '% Mapped'
+      description: '% Mapped reads from samtools stats'
+    title: '% Mapped'
+    description: '% Mapped reads from samtools stats'
+    unit: '%'
+  mosdepth_coverage.1_x_pc:
+    sources:
+    - anchor: general_stats_table
+      metric: 1_x_pc
+      section_key: mosdepth
+      tool: mosdepth_coverage
+      namespace: Mosdepth coverage
+      title: ≥ 1X
+      description: Fraction of genome with at least 1X coverage
+    title: ≥ 1X
+    description: Fraction of genome with at least 1X coverage
+    unit: '%'
+  mosdepth_coverage.5_x_pc:
+    sources:
+    - anchor: general_stats_table
+      metric: 5_x_pc
+      section_key: mosdepth
+      tool: mosdepth_coverage
+      namespace: Mosdepth coverage
+      title: ≥ 5X
+      description: Fraction of genome with at least 5X coverage
+    title: ≥ 5X
+    description: Fraction of genome with at least 5X coverage
+    unit: '%'
+  mosdepth_coverage.10_x_pc:
+    sources:
+    - anchor: general_stats_table
+      metric: 10_x_pc
+      section_key: mosdepth
+      tool: mosdepth_coverage
+      namespace: Mosdepth coverage
+      title: ≥ 10X
+      description: Fraction of genome with at least 10X coverage
+    title: ≥ 10X
+    description: Fraction of genome with at least 10X coverage
+    unit: '%'
+  mosdepth_coverage.30_x_pc:
+    sources:
+    - anchor: general_stats_table
+      metric: 30_x_pc
+      section_key: mosdepth
+      tool: mosdepth_coverage
+      namespace: Mosdepth coverage
+      title: ≥ 30X
+      description: Fraction of genome with at least 30X coverage
+    title: ≥ 30X
+    description: Fraction of genome with at least 30X coverage
+    unit: '%'
+  mosdepth_coverage.50_x_pc:
+    sources:
+    - anchor: general_stats_table
+      metric: 50_x_pc
+      section_key: mosdepth
+      tool: mosdepth_coverage
+      namespace: Mosdepth coverage
+      title: ≥ 50X
+      description: Fraction of genome with at least 50X coverage
+    title: ≥ 50X
+    description: Fraction of genome with at least 50X coverage
+    unit: '%'
+  mosdepth_coverage.median_coverage:
+    sources:
+    - anchor: general_stats_table
+      metric: median_coverage
+      section_key: mosdepth
+      tool: mosdepth_coverage
+      namespace: Mosdepth coverage
+      title: Median
+      description: Median coverage
+    title: Median
+    description: Median coverage
+    unit: X
+  picard_collectmultiplemetrics.summed_median:
+    sources:
+    - anchor: general_stats_table
+      metric: summed_median
+      section_key: picard
+      tool: picard_collectmultiplemetrics
+      namespace: 'Picard CollectMultipleMetrics: InsertSizeMetrics'
+      title: Insert Size
+      description: Median Insert Size, all read orientations (bp)
+    title: Insert Size
+    description: Median Insert Size, all read orientations (bp)
+    unit: ' bp'
+  picard_collectmultiplemetrics.summed_mean:
+    sources:
+    - anchor: general_stats_table
+      metric: summed_mean
+      section_key: picard
+      tool: picard_collectmultiplemetrics
+      namespace: 'Picard CollectMultipleMetrics: InsertSizeMetrics'
+      title: Mean Insert Size
+      description: Mean Insert Size, all read orientations (bp)
+    title: Mean Insert Size
+    description: Mean Insert Size, all read orientations (bp)
+    unit: ' bp'
+  rseqc_bam_stats.proper_pairs_percent:
+    sources:
+    - anchor: general_stats_table
+      metric: proper_pairs_percent
+      section_key: rseqc
+      tool: rseqc_bam_stats
+      namespace: 'RSeQC BAM stats: Bam Stat'
+      title: Proper Pairs
+      description: '% Reads mapped in proper pairs'
+    title: Proper Pairs
+    description: '% Reads mapped in proper pairs'
+    unit: '%'

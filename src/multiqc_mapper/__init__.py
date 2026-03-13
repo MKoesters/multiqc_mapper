@@ -20,4 +20,4 @@ from .mapper import ConceptRegistry, resolve
 from .discover import discover_concepts
 
 __all__ = ["ConceptRegistry", "resolve", "discover_concepts"]
-__version__ = "0.1.0"
+__version__ = "0.1.1"

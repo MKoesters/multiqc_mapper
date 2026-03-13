@@ -28,6 +28,7 @@ jobs:
   publish:
     needs: build
     runs-on: ubuntu-latest
+    environment: pypipublish
     steps:
       - name: Download dist artifacts
         uses: actions/download-artifact@v4
